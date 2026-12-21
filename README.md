@@ -6,9 +6,9 @@
 
 I'm **Mariya Maheen**, a CS student from Hyderabad, collecting skills like side quests.
 
-- 🧪 **Now:** QA Intern at Edullent and Generative AI Intern at EMBEDDRA AI
-- 🚀 **Built:** Revizen, an AI study assistant
-- 🔍 **Explored:** AI/ML, data analytics, software testing
+-  **Now:** QA Intern at Edullent and Generative AI Intern at EMBEDDRA AI
+-  **Built:** Revizen, an AI study assistant
+-  **Explored:** AI/ML, data analytics, software testing
 
 <h3 align="center">Languages and activity</h3>
 
@@ -17,7 +17,7 @@ I'm **Mariya Maheen**, a CS student from Hyderabad, collecting skills like side 
 <h3 align="center">Quests</h3>
 
 <details>
-<summary>📚 <b>Revizen: the study assistant</b></summary>
+<summary> <b>Revizen: the study assistant</b></summary>
 <br>
 
 Upload notes, ask questions, and generate quizzes, flashcards and summaries.
@@ -29,7 +29,7 @@ Upload notes, ask questions, and generate quizzes, flashcards and summaries.
 </details>
 
 <details>
-<summary>🐞 <b>Bug Hunt: testing Revizen</b></summary>
+<summary> <b>Bug Hunt: testing Revizen</b></summary>
 <br>
 
 Test cases, execution, defect finding and bug reports.
@@ -41,7 +41,7 @@ Test cases, execution, defect finding and bug reports.
 </details>
 
 <details>
-<summary>📊 <b>Sales Dungeon: Classic Models</b></summary>
+<summary> <b>Sales Dungeon: Classic Models</b></summary>
 <br>
 
 An interactive dashboard of sales, products, customers and regions.
@@ -64,7 +64,7 @@ Exploring trends in Netflix movies and TV shows.
 
 </details>
 
-<p align="center"><img width="100%" alt="Pac-Man eating my contribution graph" src="https://raw.githubusercontent.com/MariyaMaheen/MariyaMaheen/output/pacman-contribution-graph-dark.svg"></p>
+<p align="center"><img width="100%" alt="Snake eating my contribution graph" src="https://raw.githubusercontent.com/MariyaMaheen/MariyaMaheen/output/snake.svg"></p>
 
 <h3 align="center">Contacts</h3>
 
