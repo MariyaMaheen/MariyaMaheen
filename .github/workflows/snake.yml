@@ -14,6 +14,16 @@ jobs:
       - uses: abozanona/pacman-contribution-graph@v5.3.2
         with:
           github_user_name: MariyaMaheen
+      - name: keep only Pac-Man
+        shell: python
+        run: |
+          import re
+          p='dist/pacman-contribution-graph-dark.svg'
+          s=open(p).read()
+          # remove ghosts and maze walls
+          for tag,key in (('use','href="#ghost'),('rect','id="w[hv]-')):
+              s=re.sub(rf'<{tag}\b[^>]*?{key}[^>]*?(?:/>|>.*?</{tag}>)','',s,flags=re.S)
+          open(p,'w').write(s)
       - uses: crazy-max/ghaction-github-pages@v4
         with:
           target_branch: output
