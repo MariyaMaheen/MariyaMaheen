@@ -14,7 +14,20 @@ jobs:
       - uses: Platane/snk/svg-only@v3
         with:
           github_user_name: MariyaMaheen
-          outputs: dist/snake.svg?palette=github-dark&color_snake=#2dd4bf
+          outputs: dist/snake.svg?palette=github-dark&color_snake=#f97316
+      - name: even body and add eyes
+        shell: python
+        run: |
+          import re
+          p='dist/snake.svg'
+          s=open(p).read()
+          def seg(m):
+              n=m.group(1)
+              r=f'<rect x="1" y="1" width="14" height="14" rx="3"/>'
+              if n=='0': r+='<circle cx="5" cy="5" r="2.2" style="fill:#000"/><circle cx="11" cy="5" r="2.2" style="fill:#000"/>'
+              return f'<g class="s s{n}">{r}</g>'
+          s=re.sub(r'<rect class="s s(\d+)"[^>]*/>',seg,s)
+          open(p,'w').write(s)
       - uses: crazy-max/ghaction-github-pages@v4
         with:
           target_branch: output
