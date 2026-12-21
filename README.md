@@ -64,7 +64,7 @@ Exploring trends in Netflix movies and TV shows.
 
 </details>
 
-<p align="center"><img width="100%" alt="Contribution snake" src="https://raw.githubusercontent.com/MariyaMaheen/MariyaMaheen/output/snake.svg"></p>
+<p align="center"><img width="100%" alt="Pac-Man eating my contribution graph" src="https://raw.githubusercontent.com/MariyaMaheen/MariyaMaheen/output/pacman-contribution-graph-dark.svg"></p>
 
 <h3 align="center">Contacts</h3>
 
